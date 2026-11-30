@@ -87,7 +87,9 @@ You can:
 - opt out of statistics and personalized ads in your phone settings;
 - delete your account and all cloud data.
 
-To delete your account, choose account deletion in the app's "Profile" section (if your version has it) or write to [{{ site.email }}](mailto:{{ site.email }}). Write from the address linked to your account, or say that you used the app without signing in. We will delete the data within 30 days and confirm it.
+To delete your account, choose account deletion in the app's "Profile" section or write to [{{ site.email }}](mailto:{{ site.email }}). Write from the address linked to your account, or say that you used the app without signing in. We will delete the data within 30 days and confirm it.
+
+How to delete your account in the app or by email: [Delete your account]({{ site.baseurl }}/en/delete-account.html).
 
 ## 8. Children
 
