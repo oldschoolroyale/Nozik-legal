@@ -87,7 +87,9 @@ Siz:
 - telefon sozlamalarida statistika va shaxsiylashtirilgan reklamadan voz kechishingiz;
 - akkauntni va bulutdagi barcha maʼlumotlarni oʻchirishingiz mumkin.
 
-Akkauntni oʻchirish uchun ilovaning «Profil» boʻlimida akkauntni oʻchirishni tanlang (agar versiyangizda bu funksiya boʻlsa) yoki [{{ site.email }}](mailto:{{ site.email }}) manziliga yozing. Akkaunt bogʻlangan manzildan yozing yoki ilovadan akkauntsiz foydalanganingizni koʻrsating. Maʼlumotlarni 30 kun ichida oʻchiramiz va bu haqda xabar beramiz.
+Akkauntni oʻchirish uchun ilovaning «Profil» boʻlimida akkauntni oʻchirishni tanlang yoki [{{ site.email }}](mailto:{{ site.email }}) manziliga yozing. Akkaunt bogʻlangan manzildan yozing yoki ilovadan akkauntsiz foydalanganingizni koʻrsating. Maʼlumotlarni 30 kun ichida oʻchiramiz va bu haqda xabar beramiz.
+
+Akkauntni ilovada yoki pochta orqali qanday oʻchirish: [Akkauntni oʻchirish]({{ site.baseurl }}/uz/delete-account.html).
 
 ## 8. Bolalar
 
