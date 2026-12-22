@@ -35,7 +35,6 @@ We will delete the data within 30 days and confirm it by email.
 - your account (Google or email sign-in);
 - cycle history: period days and settings for period and cycle length;
 - the wellbeing diary: flow, symptoms, mood and notes;
-- the missed fasting days counter, if you turned it on;
 - first-launch answers: language, goal and cycle details;
 - app settings and reminders;
 - all of the above both on your phone and in the cloud (Google Cloud Firestore).

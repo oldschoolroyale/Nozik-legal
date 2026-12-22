@@ -26,10 +26,9 @@ For any question about your data, write to [{{ site.email }}](mailto:{{ site.ema
 - answers on first launch: language, goal (track the cycle or get pregnant), usual period and cycle length, start date of the last period;
 - calendar marks: period days;
 - diary: flow, symptoms, mood and short notes;
-- missed fasting days counter (from version 1.1, only if you turn it on yourself): whether it is on, Ramadan dates if you corrected them, your correction to the number of missed days, and how many days you have made up;
 - app settings (for example, whether to show cycle days and fertile days).
 
-Cycle, symptom and mood data are health data. The fasting days counter may reveal your religious beliefs. We treat all of this as especially sensitive.
+Cycle, symptom and mood data are health data. We treat them as especially sensitive.
 
 **Account data:**
 
@@ -42,9 +41,9 @@ Cycle, symptom and mood data are health data. The fasting days counter may revea
 - usage statistics (Google Analytics for Firebase): which screens are opened and which actions are taken, such as "period marked" or "diary entry saved", plus language, approximate country and an app installation identifier. To understand who the app helps and how, we also send first-launch answers without dates: your goal (track the cycle or get pregnant) and your usual period and cycle length;
 - push notifications on Android (OneSignal): the device address used to deliver notifications (push token), device model, system and app version, language, time zone, country, IP address, whether notifications are allowed, and when and how long you use the app. If you are signed in, also the random identifier of your account, without your name or email.
 
-Your cycle dates, symptoms, moods and note texts are **never** included in statistics or crash reports. For actions in the calendar and diary we send only the fact of the action and counts, and for the fasting days counter only that it was turned on.
+Your cycle dates, symptoms, moods and note texts are **never** included in statistics or crash reports. For actions in the calendar and diary we send only the fact of the action and counts.
 
-Your goal, cycle dates and length, symptoms, moods, notes and fasting days counter are **never** sent to OneSignal. Period and fertile-day reminders are created by your phone itself, without OneSignal.
+Your goal, cycle dates and length, symptoms, moods and notes are **never** sent to OneSignal. Period and fertile-day reminders are created by your phone itself, without OneSignal.
 
 **App versions before 1.1** also sent your goal to OneSignal, and sent to statistics the number of days since your last period at the time of first launch. From version 1.1 we no longer do this, and the goal already sent to OneSignal is deleted when you open the updated app.
 
@@ -65,7 +64,7 @@ We process health data based on your consent, which you give when you start usin
 
 All data is stored on your phone first. The app works without the internet.
 
-So that your history is not lost, cycle marks, diary entries, the fasting days counter and first-launch answers are copied to Google Cloud Firestore. The servers are in Frankfurt (Germany, European Union). Crash reports and statistics are processed on Google servers that may be located in other countries. OneSignal stores push notification data in Europe and also processes it in the United States and other countries. By using the app, you agree to this cross-border transfer.
+So that your history is not lost, cycle marks, diary entries and first-launch answers are copied to Google Cloud Firestore. The servers are in Frankfurt (Germany, European Union). Crash reports and statistics are processed on Google servers that may be located in other countries. OneSignal stores push notification data in Europe and also processes it in the United States and other countries. By using the app, you agree to this cross-border transfer.
 
 Data is sent over an encrypted connection. Only your account can access your records in the cloud: the database security rules enforce this.
 
@@ -83,7 +82,7 @@ The PDF report for your doctor is created on your phone. Only the people you sen
 
 ## 6. How long we keep data
 
-- cycle, diary and fasting days counter data are kept until you delete them or your account;
+- cycle and diary data are kept until you delete them or your account;
 - crash reports are kept for up to 90 days;
 - usage statistics are kept for up to 14 months;
 - push notification data is kept in OneSignal while it is needed to deliver notifications. When you sign out or delete your account, your phone is unlinked from the account identifier, and we delete the remaining record on request;

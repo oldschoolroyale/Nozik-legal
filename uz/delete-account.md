@@ -35,7 +35,6 @@ Maʼlumotlarni 30 kun ichida oʻchiramiz va bu haqda xat orqali xabar beramiz.
 - akkaunt (Google yoki elektron pochta orqali kirish);
 - sikl tarixi: hayz kunlari, hayz va sikl davomiyligi sozlamalari;
 - kayfiyat kundaligi: ajralmalar, alomatlar, kayfiyat va qaydlar;
-- qoldirilgan roʻza kunlari hisobi, agar uni yoqqan boʻlsangiz;
 - birinchi ishga tushirishdagi javoblar: til, maqsad va sikl haqidagi maʼlumotlar;
 - ilova sozlamalari va eslatmalar;
 - yuqoridagilarning barchasi telefonda ham, bulutda ham (Google Cloud Firestore).
