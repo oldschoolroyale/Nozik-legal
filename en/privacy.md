@@ -8,7 +8,7 @@ permalink: /en/privacy.html
 
 # Privacy Policy
 
-<p class="date">Effective {{ site.effective_date_en }}</p>
+<p class="date">Effective {{ site.privacy_date_en }}</p>
 
 Nozik is a menstrual cycle calendar. You trust us with information about your health, so we collect only what the app needs to work, and we never sell your data.
 
@@ -38,9 +38,14 @@ Cycle, symptom and mood data are health data. We treat them as especially sensit
 **Technical data:**
 
 - crash reports (Firebase Crashlytics): device model, system and app version, technical description of the error;
-- usage statistics (Google Analytics for Firebase): which screens are opened and which actions are taken, such as "period marked" or "diary entry saved", plus language, approximate country and an app installation identifier.
+- usage statistics (Google Analytics for Firebase): which screens are opened and which actions are taken, such as "period marked" or "diary entry saved", plus language, approximate country and an app installation identifier. To understand who the app helps and how, we also send first-launch answers without dates: your goal (track the cycle or get pregnant) and your usual period and cycle length;
+- push notifications on Android (OneSignal): the device address used to deliver notifications (push token), device model, system and app version, language, time zone, country, IP address, whether notifications are allowed, and when and how long you use the app. If you are signed in, also the random identifier of your account, without your name or email.
 
-Your cycle dates, symptoms, moods and note texts are **never** included in statistics or crash reports. We send only the fact of an action and counts.
+Your cycle dates, symptoms, moods and note texts are **never** included in statistics or crash reports. For actions in the calendar and diary we send only the fact of the action and counts.
+
+Your goal, cycle dates and length, symptoms, moods and notes are **never** sent to OneSignal. Period and fertile-day reminders are created by your phone itself, without OneSignal.
+
+**App versions before 1.1** also sent your goal to OneSignal, and sent to statistics the number of days since your last period at the time of first launch. From version 1.1 we no longer do this, and the goal already sent to OneSignal is deleted when you open the updated app.
 
 **Advertising.** The free version of the app may show ads from Google AdMob. AdMob may use your device's advertising identifier. Your health data is never shared with ad networks. You can turn off personalized ads in your phone settings.
 
@@ -50,6 +55,7 @@ Your cycle dates, symptoms, moods and note texts are **never** included in stati
 - to back up your history in the cloud and restore it on a new phone if you are signed in;
 - to find and fix bugs;
 - to understand which features are useful and improve the app;
+- to send push notifications about the app in your language, if you allow them;
 - to show ads in the free version.
 
 We process health data based on your consent, which you give when you start using the app. You can withdraw consent at any time by deleting your data (section 7).
@@ -58,15 +64,18 @@ We process health data based on your consent, which you give when you start usin
 
 All data is stored on your phone first. The app works without the internet.
 
-So that your history is not lost, cycle marks, diary entries and first-launch answers are copied to Google Cloud Firestore. The servers are in Frankfurt (Germany, European Union). Crash reports and statistics are processed on Google servers that may be located in other countries. By using the app, you agree to this cross-border transfer.
+So that your history is not lost, cycle marks, diary entries and first-launch answers are copied to Google Cloud Firestore. The servers are in Frankfurt (Germany, European Union). Crash reports and statistics are processed on Google servers that may be located in other countries. OneSignal stores push notification data in Europe and also processes it in the United States and other countries. By using the app, you agree to this cross-border transfer.
 
 Data is sent over an encrypted connection. Only your account can access your records in the cloud: the database security rules enforce this.
+
+On Android, app data is not included in Google backups and is not copied when you transfer data from an old phone (from version 1.1). To see your history on a new phone, sign in to your account. On iPhone, app data may be included in your iCloud or computer backup if you have turned it on.
 
 ## 5. Who we share data with
 
 We do not sell or rent your data. We share it only with:
 
 - Google LLC and its affiliates, which run Firebase (authentication, database, Crashlytics, Analytics) and AdMob. Google processes data on our behalf and under its own rules: [policies.google.com/privacy](https://policies.google.com/privacy);
+- OneSignal, Inc. (USA), which delivers push notifications on Android. Section 2 lists what it receives. OneSignal's rules: [onesignal.com/privacy_policy](https://onesignal.com/privacy_policy);
 - public authorities, when the law expressly requires it.
 
 The PDF report for your doctor is created on your phone. Only the people you send it to will receive it.
@@ -76,6 +85,7 @@ The PDF report for your doctor is created on your phone. Only the people you sen
 - cycle and diary data are kept until you delete them or your account;
 - crash reports are kept for up to 90 days;
 - usage statistics are kept for up to 14 months;
+- push notification data is kept in OneSignal while it is needed to deliver notifications. When you sign out or delete your account, your phone is unlinked from the account identifier, and we delete the remaining record on request;
 - if you delete the app without signing in with Google, the data on your phone is deleted with it. We delete the cloud copy linked to the anonymous account on request.
 
 ## 7. Your rights and data deletion
@@ -85,6 +95,7 @@ You can:
 - view and correct your data in the app;
 - export your history as a PDF report;
 - opt out of statistics and personalized ads in your phone settings;
+- turn off Nozik notifications in your phone settings;
 - delete your account and all cloud data.
 
 To delete your account, choose account deletion in the app's "Profile" section or write to [{{ site.email }}](mailto:{{ site.email }}). Write from the address linked to your account, or say that you used the app without signing in. We will delete the data within 30 days and confirm it.

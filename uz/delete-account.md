@@ -8,7 +8,7 @@ permalink: /uz/delete-account.html
 
 # Nozik akkaunti va maʼlumotlarini oʻchirish
 
-<p class="date">Nozik, dasturchi {{ site.developer_uz }}. Yangilangan sana: {{ site.effective_date_uz }}</p>
+<p class="date">Nozik, dasturchi {{ site.developer_uz }}. Yangilangan sana: {{ site.privacy_date_uz }}</p>
 
 Nozik akkauntingizni va barcha maʼlumotlaringizni istalgan vaqtda oʻchirishingiz mumkin: ilovaning oʻzida yoki bizga xat yozib. Oʻchirish butunlay amalga oshiriladi, maʼlumotlarni qayta tiklab boʻlmaydi.
 
@@ -42,7 +42,8 @@ Maʼlumotlarni 30 kun ichida oʻchiramiz va bu haqda xat orqali xabar beramiz.
 ## Nimalar va qancha muddat saqlanishi mumkin
 
 - Nosozlik hisobotlari (Firebase Crashlytics) salomatlik maʼlumotlarini oʻz ichiga olmaydi va 90 kun ichida avtomatik oʻchiriladi.
-- Foydalanish statistikasi (Firebase Analytics) salomatlik maʼlumotlarini oʻz ichiga olmaydi va 14 oy ichida avtomatik oʻchiriladi.
+- Foydalanish statistikasi (Firebase Analytics) sikl sanalari, simptomlar, kayfiyat va qaydlarni oʻz ichiga olmaydi va 14 oy ichida avtomatik oʻchiriladi. Unda birinchi ishga tushirishdagi javoblardan maqsad hamda odatiy hayz va sikl davomiyligi qolishi mumkin, ism va pochtasiz.
+- Push-bildirishnomalar uchun yozuv (OneSignal, faqat Android) sikl haqidagi maʼlumotlarni oʻz ichiga olmaydi. Akkaunt oʻchirilgach, telefon undan uziladi. Yozuvning oʻzini ham oʻchirishimiz uchun [{{ site.email }}](mailto:{{ site.email }}) manziliga yozing.
 - Siz allaqachon yuborgan PDF hisobotlar ularni olgan odamlarda qoladi: bizda ularga kirish imkoni yoʻq.
 
 Batafsil maʼlumot [Maxfiylik siyosatida]({{ site.baseurl }}/uz/privacy.html).

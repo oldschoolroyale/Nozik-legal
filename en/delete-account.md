@@ -8,7 +8,7 @@ permalink: /en/delete-account.html
 
 # Delete your Nozik account and data
 
-<p class="date">Nozik, developer {{ site.developer_en }}. Updated {{ site.effective_date_en }}</p>
+<p class="date">Nozik, developer {{ site.developer_en }}. Updated {{ site.privacy_date_en }}</p>
 
 You can delete your Nozik account and all your data at any time: right in the app, or by sending us an email. Deletion is permanent and can't be undone.
 
@@ -42,7 +42,8 @@ We will delete the data within 30 days and confirm it by email.
 ## What may be kept and for how long
 
 - Crash reports (Firebase Crashlytics) contain no health data and are deleted automatically within 90 days.
-- Usage statistics (Firebase Analytics) contain no health data and are deleted automatically within 14 months.
+- Usage statistics (Firebase Analytics) contain no cycle dates, symptoms, moods or notes and are deleted automatically within 14 months. They may still include your goal and usual period and cycle length from the first-launch answers, without your name or email.
+- The push notification record (OneSignal, Android only) contains no cycle data. After you delete your account, your phone is unlinked from it. To have the record itself deleted, write to [{{ site.email }}](mailto:{{ site.email }}).
 - PDF reports you have already shared stay with the people you sent them to: we have no access to them.
 
 More details are in the [Privacy Policy]({{ site.baseurl }}/en/privacy.html).
