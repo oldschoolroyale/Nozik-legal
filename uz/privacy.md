@@ -26,9 +26,10 @@ Maʼlumotlar boʻyicha har qanday savol bilan [{{ site.email }}](mailto:{{ site.
 - birinchi ishga tushirishdagi javoblar: til, maqsad (siklni kuzatish yoki homilador boʻlish), odatiy hayz va sikl davomiyligi, oxirgi hayz boshlangan sana;
 - taqvimdagi belgilar: hayz kunlari;
 - kundalik: ajralmalar miqdori, simptomlar, kayfiyat va qisqa eslatmalar;
+- qoldirilgan roʻza kunlari hisobi (1.1 versiyadan, faqat uni oʻzingiz yoqsangiz): yoqilgani, Ramazon sanalari (agar ularni tuzatgan boʻlsangiz), qoldirilgan kunlar soniga kiritgan tuzatishingiz va necha kunning qazosi tutilgani;
 - ilova sozlamalari (masalan, sikl kunlari va fertil kunlarni koʻrsatish).
 
-Sikl, simptomlar va kayfiyat haqidagi maʼlumotlar salomatlik maʼlumotlari hisoblanadi. Biz ularga alohida maxfiy maʼlumot sifatida munosabatda boʻlamiz.
+Sikl, simptomlar va kayfiyat haqidagi maʼlumotlar salomatlik maʼlumotlari hisoblanadi. Roʻza kunlari hisobi diniy eʼtiqodingiz haqida maʼlumot berishi mumkin. Biz bularning barchasiga alohida maxfiy maʼlumot sifatida munosabatda boʻlamiz.
 
 **Akkaunt maʼlumotlari:**
 
@@ -41,9 +42,9 @@ Sikl, simptomlar va kayfiyat haqidagi maʼlumotlar salomatlik maʼlumotlari hiso
 - foydalanish statistikasi (Google Analytics for Firebase): qaysi ekranlar ochilishi va qanday amallar bajarilishi, masalan «hayz belgilandi» yoki «kundalikka yozuv saqlandi», shuningdek til, taxminiy mamlakat va ilova oʻrnatilishi identifikatori. Ilova kimga va qanday yordam berayotganini tushunish uchun birinchi ishga tushirishdagi javoblarni ham sanalarsiz yuboramiz: maqsad (siklni kuzatish yoki homilador boʻlish), odatiy hayz va sikl davomiyligi;
 - Android’dagi push-bildirishnomalar (OneSignal): bildirishnoma yetkaziladigan qurilma manzili (push-token), qurilma modeli, tizim va ilova versiyasi, til, vaqt mintaqasi, mamlakat, IP-manzil, bildirishnomalarga ruxsat berilgani, ilovadan qachon va qancha foydalanishingiz. Akkauntga kirgan boʻlsangiz, shu akkauntning tasodifiy identifikatori ham yuboriladi, ism va pochtasiz.
 
-Statistika va nosozlik hisobotlariga sikl sanalari, simptomlar, kayfiyat va eslatmalar matni **tushmaydi**. Taqvim va kundalikdagi amallar haqida faqat amal bajarilgani va soni yuboriladi.
+Statistika va nosozlik hisobotlariga sikl sanalari, simptomlar, kayfiyat va eslatmalar matni **tushmaydi**. Taqvim va kundalikdagi amallar haqida faqat amal bajarilgani va soni, roʻza kunlari hisobi haqida esa faqat u yoqilgani yuboriladi.
 
-OneSignal’ga maqsad, sikl sanalari va davomiyligi, simptomlar, kayfiyat va eslatmalar **yuborilmaydi**. Hayz va fertil kunlar haqidagi eslatmalarni telefonning oʻzi yaratadi, OneSignal ishtirokisiz.
+OneSignal’ga maqsad, sikl sanalari va davomiyligi, simptomlar, kayfiyat, eslatmalar va roʻza kunlari hisobi **yuborilmaydi**. Hayz va fertil kunlar haqidagi eslatmalarni telefonning oʻzi yaratadi, OneSignal ishtirokisiz.
 
 **Ilovaning 1.1 dan oldingi versiyalari** OneSignal’ga maqsadni, statistikaga esa birinchi ishga tushirish paytida oxirgi hayzdan necha kun oʻtganini ham yuborgan. 1.1 versiyadan boshlab bunday qilmaymiz, OneSignal’ga yuborilgan maqsad esa yangilangan ilovani ochganingizda oʻchiriladi.
 
@@ -64,7 +65,7 @@ Salomatlik maʼlumotlarini ilovadan foydalanishni boshlaganingizda bergan rozili
 
 Avvalo barcha maʼlumotlar telefoningizda saqlanadi. Ilova internetsiz ham ishlaydi.
 
-Tarix yoʻqolmasligi uchun sikl belgilari, kundalik va birinchi ishga tushirishdagi javoblar Google Cloud Firestore bulutli bazasiga nusxalanadi. Serverlar Frankfurtda (Germaniya, Yevropa Ittifoqi) joylashgan. Nosozlik hisobotlari va statistika boshqa mamlakatlarda joylashgan boʻlishi mumkin boʻlgan Google serverlarida qayta ishlanadi. Push-bildirishnomalar uchun maʼlumotlarni OneSignal Yevropada saqlaydi hamda AQSh va boshqa mamlakatlarda ham qayta ishlaydi. Ilovadan foydalanishni boshlab, siz bunday transchegaraviy uzatishga rozilik bildirasiz.
+Tarix yoʻqolmasligi uchun sikl belgilari, kundalik, roʻza kunlari hisobi va birinchi ishga tushirishdagi javoblar Google Cloud Firestore bulutli bazasiga nusxalanadi. Serverlar Frankfurtda (Germaniya, Yevropa Ittifoqi) joylashgan. Nosozlik hisobotlari va statistika boshqa mamlakatlarda joylashgan boʻlishi mumkin boʻlgan Google serverlarida qayta ishlanadi. Push-bildirishnomalar uchun maʼlumotlarni OneSignal Yevropada saqlaydi hamda AQSh va boshqa mamlakatlarda ham qayta ishlaydi. Ilovadan foydalanishni boshlab, siz bunday transchegaraviy uzatishga rozilik bildirasiz.
 
 Maʼlumotlar shifrlangan ulanish orqali uzatiladi. Bulutdagi yozuvlaringizga faqat sizning akkauntingiz kira oladi: bazaning xavfsizlik qoidalari shunday sozlangan.
 
@@ -82,7 +83,7 @@ Shifokor uchun PDF hisobot telefoningizda yaratiladi. Uni faqat siz oʻzingiz yu
 
 ## 6. Maʼlumotlarni qancha saqlaymiz
 
-- sikl va kundalik maʼlumotlari ularni yoki akkauntni oʻchirmaguningizcha saqlanadi;
+- sikl, kundalik va roʻza kunlari hisobi maʼlumotlari ularni yoki akkauntni oʻchirmaguningizcha saqlanadi;
 - nosozlik hisobotlari 90 kungacha saqlanadi;
 - foydalanish statistikasi 14 oygacha saqlanadi;
 - push-bildirishnomalar uchun maʼlumotlar bildirishnomalarni yetkazish uchun kerak boʻlguncha OneSignal’da saqlanadi. Akkauntdan chiqqaningizda yoki uni oʻchirganingizda telefon akkaunt identifikatoridan uziladi, qolgan yozuvni soʻrovingiz boʻyicha oʻchiramiz;
