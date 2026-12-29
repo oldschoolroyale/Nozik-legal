@@ -38,16 +38,18 @@ Sikl, simptomlar va kayfiyat haqidagi maʼlumotlar salomatlik maʼlumotlari hiso
 **Texnik maʼlumotlar:**
 
 - nosozlik hisobotlari (Firebase Crashlytics): qurilma modeli, tizim va ilova versiyasi, xatoning texnik tavsifi;
-- foydalanish statistikasi (Google Analytics for Firebase): qaysi ekranlar ochilishi va qanday amallar bajarilishi, masalan «hayz belgilandi» yoki «kundalikka yozuv saqlandi», shuningdek til, taxminiy mamlakat va ilova oʻrnatilishi identifikatori. Ilova kimga va qanday yordam berayotganini tushunish uchun birinchi ishga tushirishdagi javoblarni ham sanalarsiz yuboramiz: maqsad (siklni kuzatish yoki homilador boʻlish), odatiy hayz va sikl davomiyligi;
+- foydalanish statistikasi (Google Analytics for Firebase): qaysi ekranlar ochilishi va qanday amallar bajarilishi, masalan «kundalikka yozuv saqlandi», shuningdek til, taxminiy mamlakat va ilova oʻrnatilishi identifikatori;
 - Android’dagi push-bildirishnomalar (OneSignal): bildirishnoma yetkaziladigan qurilma manzili (push-token), qurilma modeli, tizim va ilova versiyasi, til, vaqt mintaqasi, mamlakat, IP-manzil, bildirishnomalarga ruxsat berilgani, ilovadan qachon va qancha foydalanishingiz. Akkauntga kirgan boʻlsangiz, shu akkauntning tasodifiy identifikatori ham yuboriladi, ism va pochtasiz.
 
-Statistika va nosozlik hisobotlariga sikl sanalari, simptomlar, kayfiyat va eslatmalar matni **tushmaydi**. Taqvim va kundalikdagi amallar haqida faqat amal bajarilgani va soni yuboriladi.
+Statistika va nosozlik hisobotlariga maqsad, sikl sanalari va davomiyligi, hayz belgilari, simptomlar, kayfiyat va eslatmalar matni **tushmaydi**. Kundalikdagi yozuv haqida faqat u saqlangani, belgilangan simptom va kayfiyatlar soni hamda eslatma bor-yoʻqligi yuboriladi.
 
 OneSignal’ga maqsad, sikl sanalari va davomiyligi, simptomlar, kayfiyat va eslatmalar **yuborilmaydi**. Hayz va fertil kunlar haqidagi eslatmalarni telefonning oʻzi yaratadi, OneSignal ishtirokisiz.
 
 **Ilovaning 1.1 dan oldingi versiyalari** OneSignal’ga maqsadni, statistikaga esa birinchi ishga tushirish paytida oxirgi hayzdan necha kun oʻtganini ham yuborgan. 1.1 versiyadan boshlab bunday qilmaymiz, OneSignal’ga yuborilgan maqsad esa yangilangan ilovani ochganingizda oʻchiriladi.
 
-**Reklama.** Ilovaning bepul versiyasida Google AdMob reklamasi koʻrsatilishi mumkin. AdMob qurilmaning reklama identifikatoridan foydalanishi mumkin. Salomatligingiz haqidagi maʼlumotlar reklama tarmoqlariga hech qachon berilmaydi. Shaxsiylashtirilgan reklamani telefon sozlamalarida oʻchirib qoʻyishingiz mumkin.
+**Ilovaning 1.2 dan oldingi versiyalari** statistikaga maqsadni, odatiy hayz va sikl davomiyligini hamda hayz belgilangani faktini sanalarsiz yuborgan. 1.2 versiyadan boshlab bunday qilmaymiz. Avval yuborilgan maʼlumotlar statistikada 14 oygacha saqlanadi.
+
+**Reklama.** Android ilovasida Google AdMob reklamasi koʻrsatilishi mumkin. Reklama koʻrsatilganda Google IP-manzilni (u orqali taxminiy joylashuvni aniqlash mumkin), telefon modeli va texnik maʼlumotlarini, reklama identifikatorini, ilova oʻrnatilishi identifikatorini (statistikadagi bilan bir xil) hamda reklama koʻrsatilgani va bosilgani haqidagi maʼlumotlarni oladi. Google reklama Nozik ilovasida ochilganini koʻradi. Shaxsiylashtirilgan reklamani hamma uchun oʻchirib qoʻyganmiz. Maqsad, sikl sanalari va davomiyligi, hayz belgilari, simptomlar, kayfiyat va eslatmalarni reklama tarmoqlariga bermaymiz.
 
 ## 3. Maʼlumotlardan nima uchun foydalanamiz
 
@@ -94,7 +96,7 @@ Siz:
 
 - maʼlumotlaringizni ilovaning oʻzida koʻrishingiz va tuzatishingiz;
 - tarixingizni PDF hisobotga eksport qilishingiz;
-- telefon sozlamalarida statistika va shaxsiylashtirilgan reklamadan voz kechishingiz;
+- telefon sozlamalarida reklama identifikatorini yangilashingiz yoki oʻchirishingiz;
 - telefon sozlamalarida Nozik bildirishnomalarini oʻchirib qoʻyishingiz;
 - akkauntni va bulutdagi barcha maʼlumotlarni oʻchirishingiz mumkin.
 

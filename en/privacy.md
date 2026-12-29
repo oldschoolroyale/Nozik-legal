@@ -38,16 +38,18 @@ Cycle, symptom and mood data are health data. We treat them as especially sensit
 **Technical data:**
 
 - crash reports (Firebase Crashlytics): device model, system and app version, technical description of the error;
-- usage statistics (Google Analytics for Firebase): which screens are opened and which actions are taken, such as "period marked" or "diary entry saved", plus language, approximate country and an app installation identifier. To understand who the app helps and how, we also send first-launch answers without dates: your goal (track the cycle or get pregnant) and your usual period and cycle length;
+- usage statistics (Google Analytics for Firebase): which screens are opened and which actions are taken, such as "diary entry saved", plus language, approximate country and an app installation identifier;
 - push notifications on Android (OneSignal): the device address used to deliver notifications (push token), device model, system and app version, language, time zone, country, IP address, whether notifications are allowed, and when and how long you use the app. If you are signed in, also the random identifier of your account, without your name or email.
 
-Your cycle dates, symptoms, moods and note texts are **never** included in statistics or crash reports. For actions in the calendar and diary we send only the fact of the action and counts.
+Your goal, cycle dates and length, period marks, symptoms, moods and note texts are **never** included in statistics or crash reports. For a diary entry we send only the fact that it was saved, the number of symptoms and moods marked, and whether there is a note.
 
 Your goal, cycle dates and length, symptoms, moods and notes are **never** sent to OneSignal. Period and fertile-day reminders are created by your phone itself, without OneSignal.
 
 **App versions before 1.1** also sent your goal to OneSignal, and sent to statistics the number of days since your last period at the time of first launch. From version 1.1 we no longer do this, and the goal already sent to OneSignal is deleted when you open the updated app.
 
-**Advertising.** The free version of the app may show ads from Google AdMob. AdMob may use your device's advertising identifier. Your health data is never shared with ad networks. You can turn off personalized ads in your phone settings.
+**App versions before 1.2** sent to statistics your goal, your usual period and cycle length, and the fact that a period was marked, without dates. From version 1.2 we no longer do this. Data sent earlier is kept in statistics for up to 14 months.
+
+**Advertising.** The Android app may show ads from Google AdMob. When an ad is shown, Google receives your IP address (which can indicate your approximate location), your phone's model and technical data, the advertising identifier, the app installation identifier (the same one used in statistics), and information about ad views and taps. Google can see that the ad was opened in the Nozik app. We have turned off personalized ads for everyone. We do not share your goal, cycle dates and length, period marks, symptoms, moods or notes with ad networks.
 
 ## 3. Why we use data
 
@@ -94,7 +96,7 @@ You can:
 
 - view and correct your data in the app;
 - export your history as a PDF report;
-- opt out of statistics and personalized ads in your phone settings;
+- reset or delete the advertising identifier in your phone settings;
 - turn off Nozik notifications in your phone settings;
 - delete your account and all cloud data.
 
