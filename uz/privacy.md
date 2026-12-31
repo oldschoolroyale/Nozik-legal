@@ -51,6 +51,8 @@ OneSignal’ga maqsad, sikl sanalari va davomiyligi, simptomlar, kayfiyat va esl
 
 **Reklama.** Android ilovasida Google AdMob reklamasi koʻrsatilishi mumkin. Reklama koʻrsatilganda Google IP-manzilni (u orqali taxminiy joylashuvni aniqlash mumkin), telefon modeli va texnik maʼlumotlarini, reklama identifikatorini, ilova oʻrnatilishi identifikatorini (statistikadagi bilan bir xil) hamda reklama koʻrsatilgani va bosilgani haqidagi maʼlumotlarni oladi. Google reklama Nozik ilovasida ochilganini koʻradi. Shaxsiylashtirilgan reklamani hamma uchun oʻchirib qoʻyganmiz. Maqsad, sikl sanalari va davomiyligi, hayz belgilari, simptomlar, kayfiyat va eslatmalarni reklama tarmoqlariga bermaymiz.
 
+**Meta reklamasi orqali oʻrnatish.** Agar Android ilovasini Facebook yoki Instagram’dagi reklama orqali oʻrnatgan boʻlsangiz, qaysi reklama ishlayotganini bilish uchun dastlabki ochilishlarda Meta kompaniyasiga ilova oʻrnatilgani haqida bir marta xabar beramiz. Meta reklama identifikatorini, oʻrnatishning tasodifiy identifikatorini, IP-manzilni, telefon modeli va sozlamalarini (tizim versiyasi, til, vaqt mintaqasi, ekran oʻlchami), aloqa operatori nomini, ilova versiyasini va eʼlon belgisini oladi. Meta siz Nozik ilovasini oʻrnatganingizni biladi. Bu maʼlumotlardan sizga reklama koʻrsatish uchun foydalanishni taqiqlaymiz. Maqsad, sikl sanalari va davomiyligi, hayz belgilari, simptomlar, kayfiyat va eslatmalarni Meta’ga bermaymiz. Agar ilovani Meta reklamasi orqali oʻrnatmagan boʻlsangiz, Meta bizdan hech narsa olmaydi.
+
 ## 3. Maʼlumotlardan nima uchun foydalanamiz
 
 - taqvim, hayz, ovulyatsiya va fertil kunlar prognozi, statistika va shifokor uchun hisobotni koʻrsatish uchun;
@@ -58,7 +60,8 @@ OneSignal’ga maqsad, sikl sanalari va davomiyligi, simptomlar, kayfiyat va esl
 - xatolarni topish va tuzatish uchun;
 - qaysi funksiyalar foydali ekanini tushunish va ilovani yaxshilash uchun;
 - ruxsat bergan boʻlsangiz, ilova haqidagi push-bildirishnomalarni sizning tilingizda yuborish uchun;
-- bepul versiyada reklama koʻrsatish uchun.
+- bepul versiyada reklama koʻrsatish uchun;
+- qaysi reklama orqali ilova oʻrnatilishini bilish uchun.
 
 Salomatlik maʼlumotlarini ilovadan foydalanishni boshlaganingizda bergan roziligingiz asosida qayta ishlaymiz. Maʼlumotlarni oʻchirib, roziligingizni istalgan vaqtda qaytarib olishingiz mumkin (7-boʻlim).
 
@@ -78,6 +81,7 @@ Biz maʼlumotlaringizni sotmaymiz va ijaraga bermaymiz. Ularni faqat quyidagilar
 
 - Firebase (autentifikatsiya, baza, Crashlytics, Analytics) va AdMob ishini taʼminlaydigan Google LLC va uning boʻlinmalariga. Google maʼlumotlarni bizning topshirigʻimiz boʻyicha va oʻz qoidalariga koʻra qayta ishlaydi: [policies.google.com/privacy](https://policies.google.com/privacy);
 - Android’da push-bildirishnomalarni yetkazadigan OneSignal, Inc. (AQSh) kompaniyasiga. U nimalarni olishi 2-boʻlimda sanab oʻtilgan. OneSignal qoidalari: [onesignal.com/privacy_policy](https://onesignal.com/privacy_policy);
+- agar ilovani Facebook yoki Instagram’dagi reklama orqali oʻrnatgan boʻlsangiz, Meta Platforms, Inc. (AQSh) kompaniyasiga. U nimalarni olishi 2-boʻlimda sanab oʻtilgan. Meta qoidalari: [facebook.com/privacy/policy](https://www.facebook.com/privacy/policy);
 - qonun bevosita talab qilgan hollarda davlat organlariga.
 
 Shifokor uchun PDF hisobot telefoningizda yaratiladi. Uni faqat siz oʻzingiz yuborgan kishi oladi.

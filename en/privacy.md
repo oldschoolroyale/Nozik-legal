@@ -51,6 +51,8 @@ Your goal, cycle dates and length, symptoms, moods and notes are **never** sent 
 
 **Advertising.** The Android app may show ads from Google AdMob. When an ad is shown, Google receives your IP address (which can indicate your approximate location), your phone's model and technical data, the advertising identifier, the app installation identifier (the same one used in statistics), and information about ad views and taps. Google can see that the ad was opened in the Nozik app. We have turned off personalized ads for everyone. We do not share your goal, cycle dates and length, period marks, symptoms, moods or notes with ad networks.
 
+**Installs from Meta ads.** If you installed the Android app from an ad on Facebook or Instagram, we tell Meta about the install once, during the first launches, to learn which ads work. Meta receives the advertising identifier, a random install identifier, your IP address, your phone's model and settings (system version, language, time zone, screen size), your carrier's name, the app version and the ad's label. Meta learns that you installed Nozik. We do not allow this data to be used to show you ads. We do not share your goal, cycle dates and length, period marks, symptoms, moods or notes with Meta. If you did not install the app from a Meta ad, Meta receives nothing from us.
+
 ## 3. Why we use data
 
 - to show the calendar, the forecast of periods, ovulation and fertile days, statistics and the report for your doctor;
@@ -58,7 +60,8 @@ Your goal, cycle dates and length, symptoms, moods and notes are **never** sent 
 - to find and fix bugs;
 - to understand which features are useful and improve the app;
 - to send push notifications about the app in your language, if you allow them;
-- to show ads in the free version.
+- to show ads in the free version;
+- to learn which ads lead to installs.
 
 We process health data based on your consent, which you give when you start using the app. You can withdraw consent at any time by deleting your data (section 7).
 
@@ -78,6 +81,7 @@ We do not sell or rent your data. We share it only with:
 
 - Google LLC and its affiliates, which run Firebase (authentication, database, Crashlytics, Analytics) and AdMob. Google processes data on our behalf and under its own rules: [policies.google.com/privacy](https://policies.google.com/privacy);
 - OneSignal, Inc. (USA), which delivers push notifications on Android. Section 2 lists what it receives. OneSignal's rules: [onesignal.com/privacy_policy](https://onesignal.com/privacy_policy);
+- Meta Platforms, Inc. (USA), if you installed the app from an ad on Facebook or Instagram. Section 2 lists what it receives. Meta's rules: [facebook.com/privacy/policy](https://www.facebook.com/privacy/policy);
 - public authorities, when the law expressly requires it.
 
 The PDF report for your doctor is created on your phone. Only the people you send it to will receive it.
