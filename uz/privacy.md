@@ -49,7 +49,7 @@ OneSignal’ga maqsad, sikl sanalari va davomiyligi, simptomlar, kayfiyat va esl
 
 **Ilovaning 1.2 dan oldingi versiyalari** statistikaga maqsadni, odatiy hayz va sikl davomiyligini hamda hayz belgilangani faktini sanalarsiz yuborgan. 1.2 versiyadan boshlab bunday qilmaymiz. Avval yuborilgan maʼlumotlar statistikada 14 oygacha saqlanadi.
 
-**Reklama.** Android ilovasida Google AdMob reklamasi koʻrsatilishi mumkin. Reklama koʻrsatilganda Google IP-manzilni (u orqali taxminiy joylashuvni aniqlash mumkin), telefon modeli va texnik maʼlumotlarini, reklama identifikatorini, ilova oʻrnatilishi identifikatorini (statistikadagi bilan bir xil) hamda reklama koʻrsatilgani va bosilgani haqidagi maʼlumotlarni oladi. Google reklama Nozik ilovasida ochilganini koʻradi. Shaxsiylashtirilgan reklamani hamma uchun oʻchirib qoʻyganmiz. Maqsad, sikl sanalari va davomiyligi, hayz belgilari, simptomlar, kayfiyat va eslatmalarni reklama tarmoqlariga bermaymiz.
+**Reklama.** Android va iPhone ilovasida Google AdMob reklamasi koʻrsatilishi mumkin. Reklama koʻrsatilganda Google IP-manzilni (u orqali taxminiy joylashuvni aniqlash mumkin), telefon modeli va texnik maʼlumotlarini, reklama identifikatorini (faqat Android’da), ilova oʻrnatilishi identifikatorini (statistikadagi bilan bir xil) hamda reklama koʻrsatilgani va bosilgani haqidagi maʼlumotlarni oladi. Google reklama Nozik ilovasida ochilganini koʻradi. Shaxsiylashtirilgan reklamani hamma uchun oʻchirib qoʻyganmiz. Maqsad, sikl sanalari va davomiyligi, hayz belgilari, simptomlar, kayfiyat va eslatmalarni reklama tarmoqlariga bermaymiz.
 
 ## 3. Maʼlumotlardan nima uchun foydalanamiz
 

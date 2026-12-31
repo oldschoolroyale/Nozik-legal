@@ -49,7 +49,7 @@ Your goal, cycle dates and length, symptoms, moods and notes are **never** sent 
 
 **App versions before 1.2** sent to statistics your goal, your usual period and cycle length, and the fact that a period was marked, without dates. From version 1.2 we no longer do this. Data sent earlier is kept in statistics for up to 14 months.
 
-**Advertising.** The Android app may show ads from Google AdMob. When an ad is shown, Google receives your IP address (which can indicate your approximate location), your phone's model and technical data, the advertising identifier, the app installation identifier (the same one used in statistics), and information about ad views and taps. Google can see that the ad was opened in the Nozik app. We have turned off personalized ads for everyone. We do not share your goal, cycle dates and length, period marks, symptoms, moods or notes with ad networks.
+**Advertising.** The Android and iPhone apps may show ads from Google AdMob. When an ad is shown, Google receives your IP address (which can indicate your approximate location), your phone's model and technical data, the advertising identifier (Android only), the app installation identifier (the same one used in statistics), and information about ad views and taps. Google can see that the ad was opened in the Nozik app. We have turned off personalized ads for everyone. We do not share your goal, cycle dates and length, period marks, symptoms, moods or notes with ad networks.
 
 ## 3. Why we use data
 
